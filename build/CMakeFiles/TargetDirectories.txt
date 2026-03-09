@@ -1,0 +1,3 @@
+/home/jupyter/1/ClassA/build/CMakeFiles/my_program.dir
+/home/jupyter/1/ClassA/build/CMakeFiles/edit_cache.dir
+/home/jupyter/1/ClassA/build/CMakeFiles/rebuild_cache.dir
